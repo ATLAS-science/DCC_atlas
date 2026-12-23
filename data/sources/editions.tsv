@@ -1,0 +1,7 @@
+# One row per edition of DCC. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2014	2	sigcomm	August 18, 2014	Chicago, IL, USA	https://doi.org/10.1145/2627566
+2	2015	3	sigmetrics	June 15-19, 2015	Portland, OR, USA	https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+3	2016	4	podc	July 25, 2016	Chicago, IL, USA	https://doi.org/10.1145/2955193
+4	2019	0	disc	October 18, 2019	Budapest, Hungary	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+5	2020	0	sigmetrics	June 8, 2020	Boston, MA, USA, online	https://doi.org/10.1145/3439602.3439617

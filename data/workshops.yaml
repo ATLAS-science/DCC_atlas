@@ -1,0 +1,19 @@
+# All DCC workshops. host = the bigger conference it was held together with: sigmetrics = SIGMETRICS (ACM International Conference on Measurement and Modeling of Computer Systems), sigcomm = SIGCOMM (ACM Conference on Data Communication), podc = PODC (ACM Symposium on Principles of Distributed Computing), disc = DISC (International Symposium on Distributed Computing).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2014, dates: "August 18, 2014", place: "Chicago, IL, USA", web: "https://doi.org/10.1145/2627566", program: "dcc2014.txt", checked: true, host: sigcomm}   # 2nd DCC
+- {n: 2, year: 2015, dates: "June 15-19, 2015", place: "Portland, OR, USA", web: "https://www.sigmetrics.org/sigmetrics2015/workshops.shtml", program: "dcc2015.txt", checked: true, host: sigmetrics}   # 3rd DCC
+- {n: 3, year: 2016, dates: "July 25, 2016", place: "Chicago, IL, USA", web: "https://doi.org/10.1145/2955193", program: "dcc2016.txt", checked: true, host: podc}   # 4th DCC
+- {n: 4, year: 2019, dates: "October 18, 2019", place: "Budapest, Hungary", web: "https://www.disc-conference.org/wp/mirrors/dcc2019/index.html", program: "dcc2019.txt", checked: true, host: disc}   #  DCC
+- {n: 5, year: 2020, dates: "June 8, 2020", place: "Boston, MA, USA, online", web: "https://doi.org/10.1145/3439602.3439617", program: "dcc2020.txt", checked: true, host: sigmetrics}   #  DCC
