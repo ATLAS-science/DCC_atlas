@@ -26,7 +26,7 @@ DCC has its own organizers. It moved from conference to conference: UCC in 2013,
 - The papers come from dblp (https://dblp.org/), the organizers from the proceedings and the pages of the workshop. Each file in `data/programs/` names its source.
 - The people are matched with [dblp](https://dblp.org/), which gives every author an id of their own. A name that
   fits no single person in dblp is written as printed.
-- **Not complete yet**: the programmes of 2013, 2017 and 2021, and the organizers of 2016.
+- **Not complete yet**: the programmes of 2013, 2017 and 2021.
 
 ## Files
 

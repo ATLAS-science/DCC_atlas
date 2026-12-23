@@ -118,6 +118,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:patrick-eugster-dblpbexeeed",
+   "name": "Patrick Eugster",
+   "aliases": [],
+   "dblp": [
+    "14/4443"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:stefan-schmid-dblpfixdcijyb",
    "name": "Stefan Schmid",
    "aliases": [],
@@ -1186,18 +1198,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:patrick-eugster-dblpbexeeed",
-   "name": "Patrick Eugster",
-   "aliases": [],
-   "dblp": [
-    "14/4443"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:pau-escrich-garcia-dblpbcaxeehe",
    "name": "Pau Escrich Garcia",
    "aliases": [],
@@ -1750,11 +1750,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:ivona-brandic-dblphbxcbdg",
-   "name": "Ivona Brandic",
+   "id": "name:james-kempf-dblpdjxfjca",
+   "name": "James Kempf",
    "aliases": [],
    "dblp": [
-    "71/2136"
+    "39/5920"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1762,11 +1762,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:james-kempf-dblpdjxfjca",
-   "name": "James Kempf",
+   "id": "name:ivona-brandic-dblphbxcbdg",
+   "name": "Ivona Brandic",
    "aliases": [],
    "dblp": [
-    "39/5920"
+    "71/2136"
    ],
    "orcid": "",
    "affiliations": [],
@@ -2703,12 +2703,51 @@
    "edition": 3,
    "year": 2016,
    "kind": "session",
-   "title": "Papers",
+   "title": "Organizers",
    "session": "",
    "people": []
   },
   {
    "id": "dcc2016:001",
+   "edition": 3,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:patrick-eugster-dblpbexeeed",
+     "as_printed": "Patrick Eugster",
+     "role": "organizer"
+    },
+    {
+     "id": "name:james-kempf-dblpdjxfjca",
+     "as_printed": "James Kempf",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rick-mcgeer-dblpdcxccah",
+     "as_printed": "Rick McGeer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-schmid-dblpeejxggff",
+     "as_printed": "Stefan Schmid",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "dcc2016:002",
+   "edition": 3,
+   "year": 2016,
+   "kind": "session",
+   "title": "Papers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dcc2016:003",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2730,7 +2769,7 @@
    ]
   },
   {
-   "id": "dcc2016:002",
+   "id": "dcc2016:004",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2760,7 +2799,7 @@
    ]
   },
   {
-   "id": "dcc2016:003",
+   "id": "dcc2016:005",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2778,7 +2817,7 @@
    ]
   },
   {
-   "id": "dcc2016:004",
+   "id": "dcc2016:006",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2808,7 +2847,7 @@
    ]
   },
   {
-   "id": "dcc2016:005",
+   "id": "dcc2016:007",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2826,7 +2865,7 @@
    ]
   },
   {
-   "id": "dcc2016:006",
+   "id": "dcc2016:008",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2856,7 +2895,7 @@
    ]
   },
   {
-   "id": "dcc2016:007",
+   "id": "dcc2016:009",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2882,7 +2921,7 @@
    ]
   },
   {
-   "id": "dcc2016:008",
+   "id": "dcc2016:010",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2900,7 +2939,7 @@
    ]
   },
   {
-   "id": "dcc2016:009",
+   "id": "dcc2016:011",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2918,7 +2957,7 @@
    ]
   },
   {
-   "id": "dcc2016:010",
+   "id": "dcc2016:012",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
@@ -2932,7 +2971,7 @@
    ]
   },
   {
-   "id": "dcc2016:011",
+   "id": "dcc2016:013",
    "edition": 3,
    "year": 2016,
    "kind": "paper",
