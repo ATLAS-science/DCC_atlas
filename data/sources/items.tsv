@@ -1,0 +1,63 @@
+# One row per programme item of DCC. Read by tools/import_items.py.
+year	kind	title	people	source
+2014	session	Organizers		https://doi.org/10.1145/2627566
+2014	talk	Organizing committee	Stefan Schmid [organizer]#449/6655;James Kempf [organizer]#39/5920;Rick McGeer [organizer]#32/2207;Yvonne Coady [organizer]#c/YvonneCoady	https://doi.org/10.1145/2627566
+2014	session	Papers		https://doi.org/10.1145/2627566
+2014	paper	Distributed cloud computing in high energy physics	Randall J. Sobie#78/961	https://dblp.org/rec/conf/sigcomm/Sobie14.html
+2014	paper	ProActive routing in scalable data centers with PARIS	Dushyant Arora#45/8776;Theophilus Benson#49/7538;Jennifer Rexford#r/JenniferRexford	https://dblp.org/rec/conf/sigcomm/AroraBR14.html
+2014	paper	Modeling and simulation of concurrent workload processing in cloud-distributed enterprise information systems	Alexandru-Florian Antonescu#119/4523;Torsten Braun#b/TorstenBraun	https://dblp.org/rec/conf/sigcomm/AntonescuB14.html
+2014	paper	DEIDtect: towards distributed elastic intrusion detection	Praveen Kumar Shanmugam#161/9331;Naveen Dasa Subramanyam#161/9304;Joe Breen#161/9333;Corey Roach#161/9319;Jacobus E. van der Merwe#m/JEvanderMerwe	https://dblp.org/rec/conf/sigcomm/ShanmugamSBRM14.html
+2014	paper	Performance of network and computing resource sharing in federated cloud systems	Walter Cerroni#27/4382	https://dblp.org/rec/conf/sigcomm/Cerroni14.html
+2014	paper	Capacity of inter-cloud layer-2 virtual networking	Yufeng Xin#30/971;Ilya Baldin#69/5132;Chris Heermann#60/10810;Anirban Mandal#31/6757;Paul Ruth#41/4541	https://dblp.org/rec/conf/sigcomm/XinBHMR14.html
+2014	paper	A virtual machine repacking in clouds: faster live migration algorithms	Makhlouf Hadji#36/8725;Paul Laborgère#161/9343	https://dblp.org/rec/conf/sigcomm/HadjiL14.html
+2014	paper	Experiences with distributed heterogeneous clouds over community networks	Mennan Selimi#147/6953;Felix Freitag#35/3049;Daniel Martí#81/4184;Roger Pueyo Centelles#08/11510;Pau Escrich Garcia#120/4474;Roger Baig#117/3741	https://dblp.org/rec/conf/sigcomm/SelimiFMCEB14.html
+2014	paper	Traffic-aware clustering and VM migration in distributed data center	Marco Cello#33/7909;Kang Xi#25/5254;H. Jonathan Chao#48/1215;Mario Marchese#13/4788	https://dblp.org/rec/conf/sigcomm/CelloXCM14.html
+2014	paper	ParaDrop: a multi-tenant platform for dynamically installed third party services on home gateways	Dale F. Willis#151/7414;Arkodeb Dasgupta#155/9540;Suman Banerjee#345/5455-1	https://dblp.org/rec/conf/sigcomm/WillisDB14.html
+2014	paper	Green latency-aware data deployment in data centers: balancing latency, energy in networks and servers	Yuqi Fan#91/3295-1;Hongli Ding#150/8018;Donghui Hu#54/2618	https://dblp.org/rec/conf/sigcomm/FanDH14.html
+2014	paper	Response time-optimized distributed cloud resource allocation	Matthias Keller#33/5836;Holger Karl#k/HolgerKarl	https://dblp.org/rec/conf/sigcomm/KellerK14.html
+2014	paper	A decomposition-based architecture for distributed virtual network embedding	Flavio Esposito#78/1529;Ibrahim Matta#m/IbrahimMatta	https://dblp.org/rec/conf/sigcomm/EspositoM14.html
+2014	paper	Optimizing job reliability via contention-free, distributed scheduling of vm checkpointing	Yu Xiang#00/6716-3;Hang Liu#43/6690-1;Tian Lan#31/83-1;H. Howie Huang#39/560;Suresh Subramaniam#10/4014	https://dblp.org/rec/conf/sigcomm/XiangLLHS14.html
+2014	paper	Traffic steering in software defined networks: planning and online routing	Zizhong Cao#18/10800;Murali S. Kodialam#99/5788;T. V. Lakshman#43/2247	https://dblp.org/rec/conf/sigcomm/CaoKL14.html
+2014	paper	Design and implementation of an OpenFlow hardware abstraction layer	Damian Parniewicz#08/395;Roberto Doriguzzi Corin#94/8851;Lukasz Ogrodowczyk#119/0142;Mehdi Rashidi-Fard#156/2996;Jon Matías#98/3058;Matteo Gerola#83/9975;Victor Fuentes#156/3010;Umar Toseef#16/6738;Adel Zaalouk#147/1108;Bartosz Belter#36/6398;Eduardo Jacob#07/6968;Kostas Pentikousis#34/2602	https://dblp.org/rec/conf/sigcomm/ParniewiczCORMG14.html
+2014	paper	Achieving efficient and fast update for multiple flows in software-defined networks	Yujie Liu#60/7006-10;Yong Li#93/2334-8;Yue Wang#33/4822-7;Athanasios V. Vasilakos#40/4747;Jian Yuan#64/4192	https://dblp.org/rec/conf/sigcomm/LiuL0VY14.html
+2015	session	Organizers		https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+2015	talk	Organizing committee	Marco Canini [organizer]#24/5715;James Kempf [organizer]#39/5920;Stefan Schmid [organizer]#449/6655	https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+2015	session	Papers		https://www.sigmetrics.org/sigmetrics2015/workshops.shtml
+2015	paper	How many planet-wide leaders should there be?	Shengyun Liu#52/9705;Marko Vukolic#57/6250	https://dblp.org/rec/journals/sigmetrics/LiuV15.html
+2015	paper	Using Straggler Replication to Reduce Latency in Large-scale Parallel Computing	Da Wang#10/3366;Gauri Joshi#119/3872;Gregory W. Wornell#94/5969	https://dblp.org/rec/journals/sigmetrics/WangJW15.html
+2015	paper	Analyzing the Network for AWS Distributed Cloud Computing	Anshul Gandhi#62/2403;Justin Chan#161/8406	https://dblp.org/rec/journals/sigmetrics/GandhiC15.html
+2015	paper	A Predictive Control Approach for Fault Management of Computing Systems	Rui Jia#118/4681;Sherif Abdelwahed#a/SherifAbdelwahed;Abdelkarim Erradi#63/3982	https://dblp.org/rec/journals/sigmetrics/JiaAE15.html
+2015	paper	Anticipating Requests to Improve Performance and Reduce Costs in Cloud Storage	Hylson Vescovi Netto#160/4516;Lau Cheuk Lung#65/85;Tulio Alberton Ribeiro#160/4638;Miguel Correia#64/2768-1;Aldelir Fernando Luiz#09/10444	https://dblp.org/rec/journals/sigmetrics/NettoLRCL15.html
+2015	paper	Admit or Reject? Preserve or Drop?: Operational Dilemmas upon Server Failures on the Cloud	Nadav Lavi#74/6034;Hanoch Levy#26/4332	https://dblp.org/rec/journals/sigmetrics/LaviL15.html
+2015	paper	Towards Designing a Truthful Online Auction Framework for Deadline-aware Cloud Resource Allocation	Tianrong Zhang#117/3338;Yufeng Xin#30/971	https://dblp.org/rec/journals/sigmetrics/ZhangX15.html
+2015	paper	Coordinated Colocation Datacenters for Economic Demand Responce	Nguyen Hoang Tran#03/1312;Cuong T. Do#82/11071;Choong Seon Hong#73/1778;Shaolei Ren#60/4548;Zhu Han#83/514	https://dblp.org/rec/journals/sigmetrics/TranDHRH15.html
+2015	paper	Distributed Cloud Market: Who Benefits from Specification Flexibilities?	Arne Ludwig#91/11237;Stefan Schmid#58/3289-1	https://dblp.org/rec/journals/sigmetrics/LudwigS15.html
+2015	paper	Deduplication-Assisted Data Reduction and Distribution in Cloud-of-Clouds	Bo Mao#26/3849-3;Suzhen Wu#18/2177	https://dblp.org/rec/journals/sigmetrics/MaoW15.html
+2015	paper	Optimal Load-Balancing for Heterogeneous Clusters	Anshul Gandhi#62/2403;Naman Mittal#171/4941;Xi Zhang#87/1222	https://dblp.org/rec/journals/sigmetrics/GandhiMZ15.html
+2015	paper	Energy Cost Aware Scheduling of MapReduce Jobs across Geographically Distributed Nodes	Tan N. Le#77/9920;Bong Jun Choi#12/7884;Pradipta De#74/1771	https://dblp.org/rec/journals/sigmetrics/LeCD15.html
+2015	paper	The Ignite Distributed Collaborative Visualization System	Sushil Bhojwani#172/0695;Matt Hemmings#172/0546;Dan Ingalls#65/3115;Jens Lincke#70/1187;Robert Krahn#42/7656;David John Lary#150/8908;Rick McGeer#32/2207;Glenn Ricart#54/1042;Marko Röder#70/11055;Yvonne Coady#c/YvonneCoady;Ulrike Stege#s/UlrikeStege	https://dblp.org/rec/journals/sigmetrics/BhojwaniHILKLMR15.html
+2016	session	Papers		https://doi.org/10.1145/2955193
+2016	paper	Next generation virtual network architecture for multi-tenant distributed clouds: challenges and emerging techniques	Joe Mambretti#12/680;Jim Hao Chen#129/5511;Fei Yeh#70/387	https://dblp.org/rec/conf/podc/MambrettiCY16.html
+2016	paper	Software-defined consistency group abstractions for virtual machines	Muntasir Raihan Rahman#53/7891;Sudarsan Piduri#219/8971;Ilya Languev#219/8985;Rean Griffith#32/6091;Indranil Gupta#02/6135	https://dblp.org/rec/conf/podc/RahmanPLGG16.html
+2016	paper	Optimized VM memory allocation based on monitored cache hit ratio	Saneyasu Yamaguchi#14/566;Eita Fujishima#177/2189	https://dblp.org/rec/conf/podc/YamaguchiF16.html
+2016	paper	vMCN: virtual mobile cloud network for realizing scalable, real-time cyber physical systems	Kiyohide Nakauchi#96/986;Francesco Bronzino#124/7226;Yozo Shoji#04/421;Ivan Seskar#49/4817;Dipankar Raychaudhuri#62/6788	https://dblp.org/rec/conf/podc/NakauchiBSSR16.html
+2016	paper	Towards migrating computation to distributed memory caches	Adam Schaub#219/9012;Michael F. Spear#67/6345	https://dblp.org/rec/conf/podc/SchaubS16.html
+2016	paper	The misbelief in delay scheduling	Derek Schatzlein#203/0831;Srivatsan Ravi#17/9098;Youngtae Noh#82/6913;Masoud Saeida Ardekani#131/6740;Patrick Eugster#14/4443	https://dblp.org/rec/conf/podc/SchatzleinRNAE16.html
+2016	paper	Adaptive resilient routing via preorders in SDN	Eman Ramadan#166/2795;Hesham Mekky#148/1928;Braulio Dumba#155/8120;Zhi-Li Zhang#07/5905	https://dblp.org/rec/conf/podc/RamadanMDZ16.html
+2016	paper	The CAT theorem and performance of transactional distributed systems	Shegufta Bakht Ahsan#150/1723;Indranil Gupta#02/6135	https://dblp.org/rec/conf/podc/AhsanG16.html
+2016	paper	New techniques to curtail the tail latency in stream processing systems	Guangxiang Du#219/8970;Indranil Gupta#02/6135	https://dblp.org/rec/conf/podc/DuG16.html
+2016	paper	Slicing in locavore infrastructures	Glenn Ricart#54/1042	https://dblp.org/rec/conf/podc/Ricart16.html
+2016	paper	DSB-SEIS: a deduplicating secure backup system with encryption intensity selection	Mortada A. Aman#219/8960;Egemen K. Çetinkaya#54/7891	https://dblp.org/rec/conf/podc/AmanC16.html
+2019	session	Organizers		https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	talk	Organizing committee	Chen Avin [organizer]#04/5911;Gabriel Scalosub [organizer]#10/833	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	session	Programme		https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	invited	Demand-aware and distributed cloud networking: Let's get physical!	Stefan Schmid#58/3289-1	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	invited	Machine Learning Training: Research Challenges and Opportunities for Distributed Computing	Giovanni Neglia#65/3868	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	invited	Towards autonomous industries	Robert Birke#09/2498	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	invited	Resilience at the Edge	Ivona Brandic#71/2136	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	invited	End-to-end orchestration automation in distributed cloud: resource, service and multi-stakeholders aspects	Róbert Szabó#46/4993	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2019	invited	Practical Network Monitoring in Software Switches	Roy Friedman#f/RoyFriedman	https://www.disc-conference.org/wp/mirrors/dcc2019/index.html
+2020	session	Organizers		https://doi.org/10.1145/3439602.3439617
+2020	talk	Organizing committee	Andrea Araldo [organizer]#147/5328;Ivona Brandic [organizer]#71/2136;Stefan Schmid [organizer]#449/6655	https://doi.org/10.1145/3439602.3439617
+2020	session	Papers		https://doi.org/10.1145/3439602.3439617
+2020	paper	Harnessing the Computing Continuum for Urgent Science	Daniel Balouek-Thomert#169/0997;Ivan Rodero#85/1328;Manish Parashar#p/ManishParashar	https://dblp.org/rec/journals/sigmetrics/Balouek-Thomert20.html

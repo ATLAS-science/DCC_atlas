@@ -1,0 +1,22 @@
+# Settings of the DCC atlas. Read by tools/build_atlas.py.
+id: dcc
+short: "DCC"
+name: "International Workshop on Distributed Cloud Computing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/DCC_atlas
+site: https://atlas-science.github.io/DCC_atlas/
+intro: >-
+  Every circle is a person who took part in DCC, the International Workshop on Distributed Cloud Computing:
+  a workshop on clouds that are spread over many places, so that the computer that answers stands near to the user.
+  It moved from conference to conference: UCC in 2013, SIGCOMM in 2014, SIGMETRICS in 2015, 2020 and 2021, PODC in 2016, INFOCOM in 2017, DISC in 2019.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from dblp (https://dblp.org/), the organizers from the proceedings and the pages of the workshop.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 2013, 2017 and 2021, and the organizers of 2016.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

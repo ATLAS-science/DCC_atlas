@@ -1,0 +1,62 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,dcc2014.txt
+1,2014,talk,Organizing committee,Stefan Schmid (organizer); James Kempf (organizer); Rick McGeer (organizer); Yvonne Coady (organizer),Organizers,,dcc2014.txt
+1,2014,session,Papers,,,,dcc2014.txt
+1,2014,paper,Distributed cloud computing in high energy physics,Randall J. Sobie,Papers,,dcc2014.txt
+1,2014,paper,ProActive routing in scalable data centers with PARIS,Dushyant Arora; Theophilus Benson; Jennifer Rexford,Papers,,dcc2014.txt
+1,2014,paper,Modeling and simulation of concurrent workload processing in cloud-distributed enterprise information systems,Alexandru-Florian Antonescu; Torsten Braun,Papers,,dcc2014.txt
+1,2014,paper,DEIDtect: towards distributed elastic intrusion detection,Praveen Kumar Shanmugam; Naveen Dasa Subramanyam; Joe Breen; Corey Roach; Jacobus E. van der Merwe,Papers,,dcc2014.txt
+1,2014,paper,Performance of network and computing resource sharing in federated cloud systems,Walter Cerroni,Papers,,dcc2014.txt
+1,2014,paper,Capacity of inter-cloud layer-2 virtual networking,Yufeng Xin; Ilya Baldin; Chris Heermann; Anirban Mandal; Paul Ruth,Papers,,dcc2014.txt
+1,2014,paper,A virtual machine repacking in clouds: faster live migration algorithms,Makhlouf Hadji; Paul Laborgère,Papers,,dcc2014.txt
+1,2014,paper,Experiences with distributed heterogeneous clouds over community networks,Mennan Selimi; Felix Freitag; Daniel Martí; Roger Pueyo Centelles; Pau Escrich Garcia; Roger Baig,Papers,,dcc2014.txt
+1,2014,paper,Traffic-aware clustering and VM migration in distributed data center,Marco Cello; Kang Xi; H. Jonathan Chao; Mario Marchese,Papers,,dcc2014.txt
+1,2014,paper,ParaDrop: a multi-tenant platform for dynamically installed third party services on home gateways,Dale F. Willis; Arkodeb Dasgupta; Suman Banerjee,Papers,,dcc2014.txt
+1,2014,paper,"Green latency-aware data deployment in data centers: balancing latency, energy in networks and servers",Yuqi Fan; Hongli Ding; Donghui Hu,Papers,,dcc2014.txt
+1,2014,paper,Response time-optimized distributed cloud resource allocation,Matthias Keller; Holger Karl,Papers,,dcc2014.txt
+1,2014,paper,A decomposition-based architecture for distributed virtual network embedding,Flavio Esposito; Ibrahim Matta,Papers,,dcc2014.txt
+1,2014,paper,"Optimizing job reliability via contention-free, distributed scheduling of vm checkpointing",Yu Xiang; Hang Liu; Tian Lan; H. Howie Huang; Suresh Subramaniam,Papers,,dcc2014.txt
+1,2014,paper,Traffic steering in software defined networks: planning and online routing,Zizhong Cao; Murali S. Kodialam; T. V. Lakshman,Papers,,dcc2014.txt
+1,2014,paper,Design and implementation of an OpenFlow hardware abstraction layer,Damian Parniewicz; Roberto Doriguzzi Corin; Lukasz Ogrodowczyk; Mehdi Rashidi-Fard; Jon Matías; Matteo Gerola; Victor Fuentes; Umar Toseef; Adel Zaalouk; Bartosz Belter; Eduardo Jacob; Kostas Pentikousis,Papers,,dcc2014.txt
+1,2014,paper,Achieving efficient and fast update for multiple flows in software-defined networks,Yujie Liu; Yong Li; Yue Wang; Athanasios V. Vasilakos; Jian Yuan,Papers,,dcc2014.txt
+2,2015,session,Organizers,,,,dcc2015.txt
+2,2015,talk,Organizing committee,Marco Canini (organizer); James Kempf (organizer); Stefan Schmid (organizer),Organizers,,dcc2015.txt
+2,2015,session,Papers,,,,dcc2015.txt
+2,2015,paper,How many planet-wide leaders should there be?,Shengyun Liu; Marko Vukolic,Papers,,dcc2015.txt
+2,2015,paper,Using Straggler Replication to Reduce Latency in Large-scale Parallel Computing,Da Wang; Gauri Joshi; Gregory W. Wornell,Papers,,dcc2015.txt
+2,2015,paper,Analyzing the Network for AWS Distributed Cloud Computing,Anshul Gandhi; Justin Chan,Papers,,dcc2015.txt
+2,2015,paper,A Predictive Control Approach for Fault Management of Computing Systems,Rui Jia; Sherif Abdelwahed; Abdelkarim Erradi,Papers,,dcc2015.txt
+2,2015,paper,Anticipating Requests to Improve Performance and Reduce Costs in Cloud Storage,Hylson Vescovi Netto; Lau Cheuk Lung; Tulio Alberton Ribeiro; Miguel Correia; Aldelir Fernando Luiz,Papers,,dcc2015.txt
+2,2015,paper,Admit or Reject? Preserve or Drop?: Operational Dilemmas upon Server Failures on the Cloud,Nadav Lavi; Hanoch Levy,Papers,,dcc2015.txt
+2,2015,paper,Towards Designing a Truthful Online Auction Framework for Deadline-aware Cloud Resource Allocation,Tianrong Zhang; Yufeng Xin,Papers,,dcc2015.txt
+2,2015,paper,Coordinated Colocation Datacenters for Economic Demand Responce,Nguyen Hoang Tran; Cuong T. Do; Choong Seon Hong; Shaolei Ren; Zhu Han,Papers,,dcc2015.txt
+2,2015,paper,Distributed Cloud Market: Who Benefits from Specification Flexibilities?,Arne Ludwig; Stefan Schmid,Papers,,dcc2015.txt
+2,2015,paper,Deduplication-Assisted Data Reduction and Distribution in Cloud-of-Clouds,Bo Mao; Suzhen Wu,Papers,,dcc2015.txt
+2,2015,paper,Optimal Load-Balancing for Heterogeneous Clusters,Anshul Gandhi; Naman Mittal; Xi Zhang,Papers,,dcc2015.txt
+2,2015,paper,Energy Cost Aware Scheduling of MapReduce Jobs across Geographically Distributed Nodes,Tan N. Le; Bong Jun Choi; Pradipta De,Papers,,dcc2015.txt
+2,2015,paper,The Ignite Distributed Collaborative Visualization System,Sushil Bhojwani; Matt Hemmings; Dan Ingalls; Jens Lincke; Robert Krahn; David John Lary; Rick McGeer; Glenn Ricart; Marko Röder; Yvonne Coady; Ulrike Stege,Papers,,dcc2015.txt
+3,2016,session,Papers,,,,dcc2016.txt
+3,2016,paper,Next generation virtual network architecture for multi-tenant distributed clouds: challenges and emerging techniques,Joe Mambretti; Jim Hao Chen; Fei Yeh,Papers,,dcc2016.txt
+3,2016,paper,Software-defined consistency group abstractions for virtual machines,Muntasir Raihan Rahman; Sudarsan Piduri; Ilya Languev; Rean Griffith; Indranil Gupta,Papers,,dcc2016.txt
+3,2016,paper,Optimized VM memory allocation based on monitored cache hit ratio,Saneyasu Yamaguchi; Eita Fujishima,Papers,,dcc2016.txt
+3,2016,paper,"vMCN: virtual mobile cloud network for realizing scalable, real-time cyber physical systems",Kiyohide Nakauchi; Francesco Bronzino; Yozo Shoji; Ivan Seskar; Dipankar Raychaudhuri,Papers,,dcc2016.txt
+3,2016,paper,Towards migrating computation to distributed memory caches,Adam Schaub; Michael F. Spear,Papers,,dcc2016.txt
+3,2016,paper,The misbelief in delay scheduling,Derek Schatzlein; Srivatsan Ravi; Youngtae Noh; Masoud Saeida Ardekani; Patrick Eugster,Papers,,dcc2016.txt
+3,2016,paper,Adaptive resilient routing via preorders in SDN,Eman Ramadan; Hesham Mekky; Braulio Dumba; Zhi-Li Zhang,Papers,,dcc2016.txt
+3,2016,paper,The CAT theorem and performance of transactional distributed systems,Shegufta Bakht Ahsan; Indranil Gupta,Papers,,dcc2016.txt
+3,2016,paper,New techniques to curtail the tail latency in stream processing systems,Guangxiang Du; Indranil Gupta,Papers,,dcc2016.txt
+3,2016,paper,Slicing in locavore infrastructures,Glenn Ricart,Papers,,dcc2016.txt
+3,2016,paper,DSB-SEIS: a deduplicating secure backup system with encryption intensity selection,Mortada A. Aman; Egemen K. Çetinkaya,Papers,,dcc2016.txt
+4,2019,session,Organizers,,,,dcc2019.txt
+4,2019,talk,Organizing committee,Chen Avin (organizer); Gabriel Scalosub (organizer),Organizers,,dcc2019.txt
+4,2019,session,Programme,,,,dcc2019.txt
+4,2019,invited,Demand-aware and distributed cloud networking: Let's get physical!,Stefan Schmid,Programme,,dcc2019.txt
+4,2019,invited,Machine Learning Training: Research Challenges and Opportunities for Distributed Computing,Giovanni Neglia,Programme,,dcc2019.txt
+4,2019,invited,Towards autonomous industries,Robert Birke,Programme,,dcc2019.txt
+4,2019,invited,Resilience at the Edge,Ivona Brandic,Programme,,dcc2019.txt
+4,2019,invited,"End-to-end orchestration automation in distributed cloud: resource, service and multi-stakeholders aspects",Róbert Szabó,Programme,,dcc2019.txt
+4,2019,invited,Practical Network Monitoring in Software Switches,Roy Friedman,Programme,,dcc2019.txt
+5,2020,session,Organizers,,,,dcc2020.txt
+5,2020,talk,Organizing committee,Andrea Araldo (organizer); Ivona Brandic (organizer); Stefan Schmid (organizer),Organizers,,dcc2020.txt
+5,2020,session,Papers,,,,dcc2020.txt
+5,2020,paper,Harnessing the Computing Continuum for Urgent Science,Daniel Balouek-Thomert; Ivan Rodero; Manish Parashar,Papers,,dcc2020.txt

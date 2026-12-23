@@ -1,0 +1,15 @@
+# DCC 2016 (4th DCC), held with PODC 2016
+# source: https://doi.org/10.1145/2955193; https://dblp.org/rec/conf/podc/MambrettiCY16.html; https://dblp.org/rec/conf/podc/RahmanPLGG16.html; https://dblp.org/rec/conf/podc/YamaguchiF16.html; https://dblp.org/rec/conf/podc/NakauchiBSSR16.html; https://dblp.org/rec/conf/podc/SchaubS16.html; https://dblp.org/rec/conf/podc/SchatzleinRNAE16.html; https://dblp.org/rec/conf/podc/RamadanMDZ16.html; https://dblp.org/rec/conf/podc/AhsanG16.html; https://dblp.org/rec/conf/podc/DuG16.html; https://dblp.org/rec/conf/podc/Ricart16.html; https://dblp.org/rec/conf/podc/AmanC16.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Next generation virtual network architecture for multi-tenant distributed clouds: challenges and emerging techniques | Joe Mambretti {Joe Mambretti Dblpbcxgia}; Jim Hao Chen {Jim Hao Chen Dblpbcjxffbb}; Fei Yeh {Fei Yeh Dblphaxdih}
+Software-defined consistency group abstractions for virtual machines | Muntasir Raihan Rahman {Muntasir Raihan Rahman Dblpfdxhijb}; Sudarsan Piduri {Sudarsan Piduri Dblpcbjxijhb}; Ilya Languev {Ilya Languev Dblpcbjxijif}; Rean Griffith {Rean Griffith Dblpdcxgajb}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+Optimized VM memory allocation based on monitored cache hit ratio | Saneyasu Yamaguchi {Saneyasu Yamaguchi Dblpbexfgg}; Eita Fujishima {Eita Fujishima Dblpbhhxcbij}
+vMCN: virtual mobile cloud network for realizing scalable, real-time cyber physical systems | Kiyohide Nakauchi {Kiyohide Nakauchi Dblpjgxjig}; Francesco Bronzino {Francesco Bronzino Dblpbcexhccg}; Yozo Shoji {Yozo Shoji Dblpaexecb}; Ivan Seskar {Ivan Seskar Dblpejxeibh}; Dipankar Raychaudhuri {Dipankar Raychaudhuri Dblpgcxghii}
+Towards migrating computation to distributed memory caches | Adam Schaub {Adam Schaub Dblpcbjxjabc}; Michael F. Spear {Michael F. Spear Dblpghxgdef}
+The misbelief in delay scheduling | Derek Schatzlein {Derek Schatzlein Dblpcadxaidb}; Srivatsan Ravi {Srivatsan Ravi Dblpbhxjaji}; Youngtae Noh {Youngtae Noh Dblpicxgjbd}; Masoud Saeida Ardekani {Masoud Saeida Ardekani Dblpbdbxghea}; Patrick Eugster {Patrick Eugster Dblpbexeeed}
+Adaptive resilient routing via preorders in SDN | Eman Ramadan {Eman Ramadan Dblpbggxchjf}; Hesham Mekky {Hesham Mekky Dblpbeixbjci}; Braulio Dumba {Braulio Dumba Dblpbffxibca}; Zhi-Li Zhang {Zhi-Li Zhang Dblpahxfjaf}
+The CAT theorem and performance of transactional distributed systems | Shegufta Bakht Ahsan {Shegufta Bakht Ahsan Dblpbfaxbhcd}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+New techniques to curtail the tail latency in stream processing systems | Guangxiang Du {Guangxiang Du Dblpcbjxijha}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+Slicing in locavore infrastructures | Glenn Ricart {Glenn Ricart Dblpfexbaec}
+DSB-SEIS: a deduplicating secure backup system with encryption intensity selection | Mortada A. Aman {Mortada A. Aman Dblpcbjxijga}; Egemen K. Çetinkaya {Egemen K. Çetinkaya Dblpfexhijb}
