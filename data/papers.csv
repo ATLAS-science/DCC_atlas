@@ -35,6 +35,8 @@ edition,year,kind,title,people,session,track,programme
 2,2015,paper,Optimal Load-Balancing for Heterogeneous Clusters,Anshul Gandhi; Naman Mittal; Xi Zhang,Papers,,dcc2015.txt
 2,2015,paper,Energy Cost Aware Scheduling of MapReduce Jobs across Geographically Distributed Nodes,Tan N. Le; Bong Jun Choi; Pradipta De,Papers,,dcc2015.txt
 2,2015,paper,The Ignite Distributed Collaborative Visualization System,Sushil Bhojwani; Matt Hemmings; Dan Ingalls; Jens Lincke; Robert Krahn; David John Lary; Rick McGeer; Glenn Ricart; Marko Röder; Yvonne Coady; Ulrike Stege,Papers,,dcc2015.txt
+3,2016,session,Organizers,,,,dcc2016.txt
+3,2016,talk,Organizing committee,Patrick Eugster (organizer); James Kempf (organizer); Rick McGeer (organizer); Stefan Schmid (organizer),Organizers,,dcc2016.txt
 3,2016,session,Papers,,,,dcc2016.txt
 3,2016,paper,Next generation virtual network architecture for multi-tenant distributed clouds: challenges and emerging techniques,Joe Mambretti; Jim Hao Chen; Fei Yeh,Papers,,dcc2016.txt
 3,2016,paper,Software-defined consistency group abstractions for virtual machines,Muntasir Raihan Rahman; Sudarsan Piduri; Ilya Languev; Rean Griffith; Indranil Gupta,Papers,,dcc2016.txt

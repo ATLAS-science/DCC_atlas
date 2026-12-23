@@ -36,6 +36,8 @@ year	kind	title	people	source
 2015	paper	Optimal Load-Balancing for Heterogeneous Clusters	Anshul Gandhi#62/2403;Naman Mittal#171/4941;Xi Zhang#87/1222	https://dblp.org/rec/journals/sigmetrics/GandhiMZ15.html
 2015	paper	Energy Cost Aware Scheduling of MapReduce Jobs across Geographically Distributed Nodes	Tan N. Le#77/9920;Bong Jun Choi#12/7884;Pradipta De#74/1771	https://dblp.org/rec/journals/sigmetrics/LeCD15.html
 2015	paper	The Ignite Distributed Collaborative Visualization System	Sushil Bhojwani#172/0695;Matt Hemmings#172/0546;Dan Ingalls#65/3115;Jens Lincke#70/1187;Robert Krahn#42/7656;David John Lary#150/8908;Rick McGeer#32/2207;Glenn Ricart#54/1042;Marko Röder#70/11055;Yvonne Coady#c/YvonneCoady;Ulrike Stege#s/UlrikeStege	https://dblp.org/rec/journals/sigmetrics/BhojwaniHILKLMR15.html
+2016	session	Organizers		https://doi.org/10.1145/2955193
+2016	talk	Organizing committee	Patrick Eugster [organizer]#14/4443;James Kempf [organizer]#39/5920;Rick McGeer [organizer]#32/2207;Stefan Schmid [organizer]#449/6655	https://doi.org/10.1145/2955193
 2016	session	Papers		https://doi.org/10.1145/2955193
 2016	paper	Next generation virtual network architecture for multi-tenant distributed clouds: challenges and emerging techniques	Joe Mambretti#12/680;Jim Hao Chen#129/5511;Fei Yeh#70/387	https://dblp.org/rec/conf/podc/MambrettiCY16.html
 2016	paper	Software-defined consistency group abstractions for virtual machines	Muntasir Raihan Rahman#53/7891;Sudarsan Piduri#219/8971;Ilya Languev#219/8985;Rean Griffith#32/6091;Indranil Gupta#02/6135	https://dblp.org/rec/conf/podc/RahmanPLGG16.html
